@@ -524,6 +524,42 @@
       "schema_failures": 0,
       "extractor": "books.v1",
       "label": "run #142: 20 records"
+    },
+    {
+      "at": "2026-12-03T07:29:17.622424Z",
+      "kind": "run",
+      "run_id": 147,
+      "records": 20,
+      "schema_failures": 0,
+      "extractor": "books.v1",
+      "label": "run #147: 20 records"
+    },
+    {
+      "at": "2026-12-03T07:29:18.033193Z",
+      "kind": "run",
+      "run_id": 148,
+      "records": 0,
+      "schema_failures": 0,
+      "extractor": "books.v1",
+      "label": "run #148: 0 records"
+    },
+    {
+      "at": "2026-12-03T07:29:18.544337Z",
+      "kind": "run",
+      "run_id": 149,
+      "records": 20,
+      "schema_failures": 0,
+      "extractor": "books.v2",
+      "label": "run #149: 20 records"
+    },
+    {
+      "at": "2026-12-03T07:29:18.828879Z",
+      "kind": "run",
+      "run_id": 150,
+      "records": 20,
+      "schema_failures": 0,
+      "extractor": "books.v1",
+      "label": "run #150: 20 records"
     }
   ],
   "runs": [
@@ -949,6 +985,50 @@
       "id": 142,
       "started_at": "2026-12-02T02:39:40.068914Z",
       "finished_at": "2026-12-02T02:39:40.234040Z",
+      "records": 20,
+      "schema_failures": 0,
+      "http_status": 200,
+      "layout_rev": 1,
+      "staged": 0,
+      "extractor": "books.v1"
+    },
+    {
+      "id": 147,
+      "started_at": "2026-12-03T07:29:17.622424Z",
+      "finished_at": "2026-12-03T07:29:18.027803Z",
+      "records": 20,
+      "schema_failures": 0,
+      "http_status": 200,
+      "layout_rev": 1,
+      "staged": 0,
+      "extractor": "books.v1"
+    },
+    {
+      "id": 148,
+      "started_at": "2026-12-03T07:29:18.033193Z",
+      "finished_at": "2026-12-03T07:29:18.527382Z",
+      "records": 0,
+      "schema_failures": 0,
+      "http_status": 200,
+      "layout_rev": 2,
+      "staged": 1,
+      "extractor": "books.v1"
+    },
+    {
+      "id": 149,
+      "started_at": "2026-12-03T07:29:18.544337Z",
+      "finished_at": "2026-12-03T07:29:18.823035Z",
+      "records": 20,
+      "schema_failures": 0,
+      "http_status": 200,
+      "layout_rev": 2,
+      "staged": 1,
+      "extractor": "books.v2"
+    },
+    {
+      "id": 150,
+      "started_at": "2026-12-03T07:29:18.828879Z",
+      "finished_at": "2026-12-03T07:29:19.065713Z",
       "records": 20,
       "schema_failures": 0,
       "http_status": 200,

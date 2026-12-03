@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:39:40.238491Z",
+  "generated_at": "2026-12-03T07:29:19.071300Z",
   "sources": [
     {
       "id": "books",
@@ -10,8 +10,8 @@
       "active_incident": null,
       "active_extractor": "books.v1",
       "last_run": {
-        "id": 142,
-        "started_at": "2026-12-02T02:39:40.068914Z",
+        "id": 150,
+        "started_at": "2026-12-03T07:29:18.828879Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -50,8 +50,8 @@
       "active_incident": null,
       "active_extractor": "hn.v2",
       "last_run": {
-        "id": 135,
-        "started_at": "2026-12-02T02:39:36.668486Z",
+        "id": 143,
+        "started_at": "2026-12-03T07:29:14.828788Z",
         "records": 30,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -59,6 +59,7 @@
         "error": null
       },
       "sparkline": [
+        30,
         30,
         30,
         30,
@@ -88,8 +89,8 @@
       "active_incident": null,
       "active_extractor": "gh.v2",
       "last_run": {
-        "id": 136,
-        "started_at": "2026-12-02T02:39:37.104983Z",
+        "id": 144,
+        "started_at": "2026-12-03T07:29:15.199091Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -97,6 +98,7 @@
         "error": null
       },
       "sparkline": [
+        20,
         20,
         20,
         20,
@@ -127,8 +129,8 @@
       "active_incident": null,
       "active_extractor": "apify.v2",
       "last_run": {
-        "id": 137,
-        "started_at": "2026-12-02T02:39:37.793848Z",
+        "id": 145,
+        "started_at": "2026-12-03T07:29:16.219686Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -136,6 +138,7 @@
         "error": null
       },
       "sparkline": [
+        20,
         20,
         20,
         20,
@@ -166,8 +169,8 @@
       "active_incident": null,
       "active_extractor": "remoteok.v2",
       "last_run": {
-        "id": 138,
-        "started_at": "2026-12-02T02:39:38.080630Z",
+        "id": 146,
+        "started_at": "2026-12-03T07:29:16.856083Z",
         "records": 100,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -175,6 +178,7 @@
         "error": null
       },
       "sparkline": [
+        100,
         100,
         100,
         100,
