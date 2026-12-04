@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:29:19.071300Z",
+  "generated_at": "2026-12-04T07:58:45.925528Z",
   "sources": [
     {
       "id": "books",
@@ -10,8 +10,8 @@
       "active_incident": null,
       "active_extractor": "books.v1",
       "last_run": {
-        "id": 150,
-        "started_at": "2026-12-03T07:29:18.828879Z",
+        "id": 158,
+        "started_at": "2026-12-04T07:58:45.679302Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -50,8 +50,8 @@
       "active_incident": null,
       "active_extractor": "hn.v2",
       "last_run": {
-        "id": 143,
-        "started_at": "2026-12-03T07:29:14.828788Z",
+        "id": 151,
+        "started_at": "2026-12-04T07:58:42.123819Z",
         "records": 30,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -59,6 +59,7 @@
         "error": null
       },
       "sparkline": [
+        30,
         30,
         30,
         30,
@@ -89,8 +90,8 @@
       "active_incident": null,
       "active_extractor": "gh.v2",
       "last_run": {
-        "id": 144,
-        "started_at": "2026-12-03T07:29:15.199091Z",
+        "id": 152,
+        "started_at": "2026-12-04T07:58:42.520691Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -129,8 +130,8 @@
       "active_incident": null,
       "active_extractor": "apify.v2",
       "last_run": {
-        "id": 145,
-        "started_at": "2026-12-03T07:29:16.219686Z",
+        "id": 153,
+        "started_at": "2026-12-04T07:58:43.674503Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -169,8 +170,8 @@
       "active_incident": null,
       "active_extractor": "remoteok.v2",
       "last_run": {
-        "id": 146,
-        "started_at": "2026-12-03T07:29:16.856083Z",
+        "id": 154,
+        "started_at": "2026-12-04T07:58:43.929676Z",
         "records": 100,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -178,6 +179,7 @@
         "error": null
       },
       "sparkline": [
+        100,
         100,
         100,
         100,
