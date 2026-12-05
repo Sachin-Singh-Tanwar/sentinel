@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:54:10.200472Z",
+  "generated_at": "2026-12-05T07:52:08.246065Z",
   "sources": [
     {
       "id": "books",
@@ -10,8 +10,8 @@
       "active_incident": null,
       "active_extractor": "books.v1",
       "last_run": {
-        "id": 166,
-        "started_at": "2026-12-04T20:54:09.796887Z",
+        "id": 174,
+        "started_at": "2026-12-05T07:52:07.999881Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -50,8 +50,8 @@
       "active_incident": null,
       "active_extractor": "hn.v2",
       "last_run": {
-        "id": 159,
-        "started_at": "2026-12-04T20:54:05.136457Z",
+        "id": 167,
+        "started_at": "2026-12-05T07:52:04.934212Z",
         "records": 30,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -90,8 +90,8 @@
       "active_incident": null,
       "active_extractor": "gh.v2",
       "last_run": {
-        "id": 160,
-        "started_at": "2026-12-04T20:54:05.407119Z",
+        "id": 168,
+        "started_at": "2026-12-05T07:52:05.653676Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -130,8 +130,8 @@
       "active_incident": null,
       "active_extractor": "apify.v2",
       "last_run": {
-        "id": 161,
-        "started_at": "2026-12-04T20:54:06.673995Z",
+        "id": 169,
+        "started_at": "2026-12-05T07:52:06.283241Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -166,13 +166,13 @@
       "name": "remoteok.com/api",
       "access": "json",
       "state": "HEALTHY",
-      "drift_score": 0.0,
+      "drift_score": 0.01,
       "active_incident": null,
       "active_extractor": "remoteok.v2",
       "last_run": {
-        "id": 162,
-        "started_at": "2026-12-04T20:54:07.194413Z",
-        "records": 100,
+        "id": 170,
+        "started_at": "2026-12-05T07:52:06.525803Z",
+        "records": 99,
         "schema_failures": 0,
         "required_nulls": 0,
         "http_status": 200,
@@ -198,7 +198,7 @@
         100,
         100,
         100,
-        100
+        99
       ]
     }
   ]
