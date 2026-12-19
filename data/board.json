@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:11:27.980858Z",
+  "generated_at": "2026-12-19T21:23:08.381696Z",
   "sources": [
     {
       "id": "books",
@@ -10,8 +10,8 @@
       "active_incident": null,
       "active_extractor": "books.v1",
       "last_run": {
-        "id": 382,
-        "started_at": "2026-12-19T17:11:27.340064Z",
+        "id": 390,
+        "started_at": "2026-12-19T21:23:08.157973Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -50,8 +50,8 @@
       "active_incident": null,
       "active_extractor": "hn.v2",
       "last_run": {
-        "id": 375,
-        "started_at": "2026-12-19T17:11:22.803713Z",
+        "id": 383,
+        "started_at": "2026-12-19T21:23:05.108308Z",
         "records": 30,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -90,8 +90,8 @@
       "active_incident": null,
       "active_extractor": "gh.v2",
       "last_run": {
-        "id": 376,
-        "started_at": "2026-12-19T17:11:23.088768Z",
+        "id": 384,
+        "started_at": "2026-12-19T21:23:05.505134Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -130,8 +130,8 @@
       "active_incident": null,
       "active_extractor": "apify.v2",
       "last_run": {
-        "id": 377,
-        "started_at": "2026-12-19T17:11:23.900524Z",
+        "id": 385,
+        "started_at": "2026-12-19T21:23:06.190349Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -170,8 +170,8 @@
       "active_incident": null,
       "active_extractor": "remoteok.v2",
       "last_run": {
-        "id": 378,
-        "started_at": "2026-12-19T17:11:24.403384Z",
+        "id": 386,
+        "started_at": "2026-12-19T21:23:06.503452Z",
         "records": 99,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -195,7 +195,7 @@
         100,
         100,
         100,
-        100,
+        99,
         99,
         99,
         99
