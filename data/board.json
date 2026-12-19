@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:02:34.404357Z",
+  "generated_at": "2026-12-19T05:17:21.728267Z",
   "sources": [
     {
       "id": "books",
@@ -10,8 +10,8 @@
       "active_incident": null,
       "active_extractor": "books.v1",
       "last_run": {
-        "id": 358,
-        "started_at": "2026-12-18T22:02:34.027560Z",
+        "id": 366,
+        "started_at": "2026-12-19T05:17:21.387418Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -50,8 +50,8 @@
       "active_incident": null,
       "active_extractor": "hn.v2",
       "last_run": {
-        "id": 351,
-        "started_at": "2026-12-18T22:02:30.767695Z",
+        "id": 359,
+        "started_at": "2026-12-19T05:17:17.997340Z",
         "records": 30,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -90,8 +90,8 @@
       "active_incident": null,
       "active_extractor": "gh.v2",
       "last_run": {
-        "id": 352,
-        "started_at": "2026-12-18T22:02:30.984321Z",
+        "id": 360,
+        "started_at": "2026-12-19T05:17:18.389309Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -130,8 +130,8 @@
       "active_incident": null,
       "active_extractor": "apify.v2",
       "last_run": {
-        "id": 353,
-        "started_at": "2026-12-18T22:02:31.762547Z",
+        "id": 361,
+        "started_at": "2026-12-19T05:17:19.046830Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -166,13 +166,13 @@
       "name": "remoteok.com/api",
       "access": "json",
       "state": "HEALTHY",
-      "drift_score": 0.0,
+      "drift_score": 0.01,
       "active_incident": null,
       "active_extractor": "remoteok.v2",
       "last_run": {
-        "id": 354,
-        "started_at": "2026-12-18T22:02:32.190225Z",
-        "records": 100,
+        "id": 362,
+        "started_at": "2026-12-19T05:17:19.427801Z",
+        "records": 99,
         "schema_failures": 0,
         "required_nulls": 0,
         "http_status": 200,
@@ -180,7 +180,6 @@
       },
       "sparkline": [
         99,
-        99,
         100,
         100,
         100,
@@ -198,7 +197,8 @@
         100,
         100,
         100,
-        100
+        100,
+        99
       ]
     }
   ]
