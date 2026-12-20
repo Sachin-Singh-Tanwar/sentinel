@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:23:08.381696Z",
+  "generated_at": "2026-12-20T05:06:45.780450Z",
   "sources": [
     {
       "id": "books",
@@ -10,8 +10,8 @@
       "active_incident": null,
       "active_extractor": "books.v1",
       "last_run": {
-        "id": 390,
-        "started_at": "2026-12-19T21:23:08.157973Z",
+        "id": 398,
+        "started_at": "2026-12-20T05:06:45.363315Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -50,8 +50,8 @@
       "active_incident": null,
       "active_extractor": "hn.v2",
       "last_run": {
-        "id": 383,
-        "started_at": "2026-12-19T21:23:05.108308Z",
+        "id": 391,
+        "started_at": "2026-12-20T05:06:41.370776Z",
         "records": 30,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -90,8 +90,8 @@
       "active_incident": null,
       "active_extractor": "gh.v2",
       "last_run": {
-        "id": 384,
-        "started_at": "2026-12-19T21:23:05.505134Z",
+        "id": 392,
+        "started_at": "2026-12-20T05:06:41.674192Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -130,8 +130,8 @@
       "active_incident": null,
       "active_extractor": "apify.v2",
       "last_run": {
-        "id": 385,
-        "started_at": "2026-12-19T21:23:06.190349Z",
+        "id": 393,
+        "started_at": "2026-12-20T05:06:42.391802Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -166,12 +166,12 @@
       "name": "remoteok.com/api",
       "access": "json",
       "state": "HEALTHY",
-      "drift_score": 0.01,
+      "drift_score": 0.0,
       "active_incident": null,
       "active_extractor": "remoteok.v2",
       "last_run": {
-        "id": 386,
-        "started_at": "2026-12-19T21:23:06.503452Z",
+        "id": 394,
+        "started_at": "2026-12-20T05:06:42.926997Z",
         "records": 99,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -194,7 +194,7 @@
         100,
         100,
         100,
-        100,
+        99,
         99,
         99,
         99,
