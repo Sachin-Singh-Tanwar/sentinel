@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:07:22.208446Z",
+  "generated_at": "2026-12-22T23:10:56.000705Z",
   "sources": [
     {
       "id": "books",
@@ -10,8 +10,8 @@
       "active_incident": null,
       "active_extractor": "books.v1",
       "last_run": {
-        "id": 446,
-        "started_at": "2026-12-22T14:07:21.814158Z",
+        "id": 454,
+        "started_at": "2026-12-22T23:10:55.735209Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -50,8 +50,8 @@
       "active_incident": null,
       "active_extractor": "hn.v2",
       "last_run": {
-        "id": 439,
-        "started_at": "2026-12-22T14:07:17.551896Z",
+        "id": 447,
+        "started_at": "2026-12-22T23:10:52.405547Z",
         "records": 30,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -90,8 +90,8 @@
       "active_incident": null,
       "active_extractor": "gh.v2",
       "last_run": {
-        "id": 440,
-        "started_at": "2026-12-22T14:07:17.929493Z",
+        "id": 448,
+        "started_at": "2026-12-22T23:10:52.707407Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -130,8 +130,8 @@
       "active_incident": null,
       "active_extractor": "apify.v2",
       "last_run": {
-        "id": 441,
-        "started_at": "2026-12-22T14:07:19.007518Z",
+        "id": 449,
+        "started_at": "2026-12-22T23:10:53.370497Z",
         "records": 20,
         "schema_failures": 0,
         "required_nulls": 0,
@@ -170,9 +170,9 @@
       "active_incident": null,
       "active_extractor": "remoteok.v2",
       "last_run": {
-        "id": 442,
-        "started_at": "2026-12-22T14:07:19.480567Z",
-        "records": 99,
+        "id": 450,
+        "started_at": "2026-12-22T23:10:53.882726Z",
+        "records": 100,
         "schema_failures": 0,
         "required_nulls": 0,
         "http_status": 200,
@@ -187,7 +187,6 @@
         100,
         100,
         100,
-        100,
         99,
         99,
         99,
@@ -198,7 +197,8 @@
         99,
         99,
         99,
-        99
+        99,
+        100
       ]
     }
   ]
